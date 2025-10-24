@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "ParkingInBlinders",
+    "slug": "ParkingInBlinders",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/cone.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.lucasgoncalves21.ParkingInBlinders"
+    },
+    "web": {
+      "favicon": ""
+    },
+    "extra": {
+      "eas": {
+        "projectId": "6443964e-4265-407e-a49a-e50ac11542ba"
+      }
+    }
+  }
+}
